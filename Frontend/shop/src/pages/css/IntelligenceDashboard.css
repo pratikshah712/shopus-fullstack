@@ -1,0 +1,295 @@
+.intelligence-page {
+  background: #f7f8fc;
+  color: #172033;
+  min-height: 60vh;
+  padding: 48px 20px 72px;
+}
+
+.insight-container {
+  margin: 0 auto;
+  max-width: 1240px;
+}
+
+.insight-heading,
+.insight-controls,
+.insight-section-heading,
+.insight-list-row,
+.insight-ask-form,
+.insight-chart-labels {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.insight-heading {
+  margin-bottom: 28px;
+}
+
+.insight-heading h1 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin: 4px 0;
+}
+
+.insight-heading p,
+.insight-muted {
+  color: #68738a;
+}
+
+.insight-eyebrow {
+  color: #635bff !important;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  margin: 0;
+}
+
+.insight-connection {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e6e9f1;
+  border-radius: 999px;
+  display: inline-flex;
+  gap: 8px;
+  padding: 9px 14px;
+  white-space: nowrap;
+}
+
+.insight-connection i {
+  background: #f59e0b;
+  border-radius: 50%;
+  height: 8px;
+  width: 8px;
+}
+
+.insight-live i {
+  background: #16a36a;
+}
+
+.insight-offline i {
+  background: #e35d6a;
+}
+
+.insight-controls {
+  background: #fff;
+  border: 1px solid #e6e9f1;
+  border-radius: 14px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+  padding: 14px;
+}
+
+.insight-controls label {
+  color: #68738a;
+  display: flex;
+  flex-direction: column;
+  font-size: .8rem;
+  gap: 4px;
+}
+
+.insight-controls select,
+.insight-controls input,
+.insight-ask-form input {
+  background: #fff;
+  border: 1px solid #dfe3ed;
+  border-radius: 8px;
+  color: #172033;
+  min-height: 40px;
+  padding: 8px 10px;
+}
+
+.insight-button {
+  background: #5146e5;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 40px;
+  padding: 9px 16px;
+}
+
+.insight-button:disabled {
+  cursor: not-allowed;
+  opacity: .6;
+}
+
+.insight-metrics {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  margin-bottom: 16px;
+}
+
+.insight-card {
+  background: #fff;
+  border: 1px solid #e7eaf2;
+  border-radius: 14px;
+  box-shadow: 0 5px 22px rgba(30, 42, 75, .035);
+  min-width: 0;
+  padding: 20px;
+}
+
+.insight-card h2 {
+  font-size: 1.05rem;
+  margin: 0 0 16px;
+}
+
+.insight-metric span {
+  color: #68738a;
+  display: block;
+  font-size: .84rem;
+}
+
+.insight-metric strong {
+  display: block;
+  font-size: 1.55rem;
+  margin-top: 10px;
+}
+
+.insight-columns {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.insight-chart svg {
+  color: #5146e5;
+  height: 190px;
+  overflow: visible;
+  width: 100%;
+}
+
+.insight-chart-labels {
+  color: #68738a;
+  font-size: .76rem;
+}
+
+.insight-stock {
+  display: grid;
+  gap: 12px;
+}
+
+.insight-stock span,
+.insight-list-row {
+  border-bottom: 1px solid #eef0f5;
+  padding: 10px 0;
+}
+
+.insight-list-row {
+  justify-content: flex-start;
+}
+
+.insight-list-row > span {
+  flex: 1;
+}
+
+.insight-list-row strong {
+  font-size: .88rem;
+  text-align: right;
+}
+
+.insight-product-image {
+  border-radius: 6px;
+  height: 42px;
+  object-fit: cover;
+  width: 42px;
+}
+
+.insight-text-link,
+.insight-list-row a {
+  color: #5146e5;
+  font-weight: 700;
+}
+
+.insight-count {
+  background: #ecebff;
+  border-radius: 999px;
+  color: #5146e5;
+  font-size: .78rem;
+  margin-left: 6px;
+  padding: 3px 8px;
+}
+
+.insight-link-button {
+  background: transparent;
+  border: 0;
+  color: #5146e5;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.insight-notification {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #eef0f5;
+  color: #172033;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 0;
+  text-align: left;
+  width: 100%;
+}
+
+.insight-notification.is-unread {
+  border-left: 3px solid #5146e5;
+  padding-left: 10px;
+}
+
+.insight-notification span,
+.insight-notification small {
+  color: #68738a;
+}
+
+.insight-chat {
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.insight-chat-message {
+  background: #f2f3ff;
+  border-radius: 10px;
+  line-height: 1.5;
+  padding: 10px 12px;
+}
+
+.insight-chat-message.user {
+  background: #eff8f4;
+}
+
+.insight-ask-form {
+  align-items: stretch;
+}
+
+.insight-ask-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+.insight-error {
+  background: #fff0f0;
+  border: 1px solid #ffd1d1;
+  border-radius: 8px;
+  color: #9c2c2c;
+  margin: 12px 0;
+  padding: 12px;
+}
+
+@media (max-width: 760px) {
+  .insight-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .insight-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .intelligence-page {
+    padding: 30px 14px 48px;
+  }
+}
