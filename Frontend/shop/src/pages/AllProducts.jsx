@@ -14,7 +14,7 @@ function AllProducts() {
 
     let FetchProducts = async () => {
 
-        let response = await axios.get("http://localhost:8000/api/ecommerce/fetchProducts", products)
+        let response = await axios.get("https://shopus-project.onrender.com//api/ecommerce/fetchProducts", products)
 
         setProducts(response.data.Products)
 
@@ -23,7 +23,7 @@ function AllProducts() {
 
     let DeleteProducts = async () => {
 
-        let response = await axios.delete(`http://localhost:8000/api/ecommerce/DeleteProducts/${_id}`, {
+        let response = await axios.delete(`https://shopus-project.onrender.com//api/ecommerce/DeleteProducts/${_id}`, {
             headers: {
                 Authorization: `Bearer ${GetToken()}`
             }

@@ -20,7 +20,7 @@ function CreateAccount() {
     let handleSubmit = async (e) => {
         e.preventDefault()
         try {
-            let response = await axios.post("http://localhost:8000/api/auth/signup", user)
+            let response = await axios.post("https://shopus-project.onrender.com//api/auth/signup", user)
             if (response.data.success) {
                 alert("Account Created SuccesFully")
                 setUser({

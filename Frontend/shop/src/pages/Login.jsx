@@ -27,7 +27,7 @@ function Login() {
   let handleSubmit = async (e) => {
     e.preventDefault()
     try {
-      let response = await axios.post("http://localhost:8000/api/auth/login", login)
+      let response = await axios.post("https://shopus-project.onrender.com//api/auth/login", login)
       if (response.data.success) {
         cookie.set("token", response.data.token, { expires: 1 })
         cookie.set("role", response.data.role , {expires:1})

@@ -22,7 +22,7 @@ function ProductDetail() {
 
     let FetchProductDetails = async () => {
         try {
-            let response = await axios.get(`http://localhost:8000/api/ecommerce/fetchSingleProducts/${_id}`)
+            let response = await axios.get(`https://shopus-project.onrender.com//api/ecommerce/fetchSingleProducts/${_id}`)
             console.log(response);
 
             if (response.data.success) {
