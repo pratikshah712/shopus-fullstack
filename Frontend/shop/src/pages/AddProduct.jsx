@@ -32,7 +32,7 @@ function AddProduct() {
     const handleSubmit = async (e) => {
         try {
             e.preventDefault()
-            let response = await axios.post("https://shopus-project.onrender.com//api/ecommerce/addProducts", product, {
+            let response = await axios.post("https://shopus-project.onrender.com/api/ecommerce/addProducts", product, {
                 headers: {
                     Authorization:
                         `Bearer ${GetToken()}`

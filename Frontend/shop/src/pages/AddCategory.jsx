@@ -21,7 +21,7 @@ function AddCategory() {
     let handleSubmit = async (e) => {
         e.preventDefault()
         try {
-            let response = await axios.post("https://shopus-project.onrender.com//api/ecommerce/addCategory", category, {
+            let response = await axios.post("https://shopus-project.onrender.com/api/ecommerce/addCategory", category, {
                 headers: {
                     Authorization: `Bearer ${GetToken()}`
                 }

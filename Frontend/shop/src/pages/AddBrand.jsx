@@ -21,7 +21,7 @@ function AddBrand() {
     let handleSubmit = async (e) => {
         e.preventDefault()
         try {
-        let response = await axios.post("https://shopus-project.onrender.com//api/ecommerce/addBrands", brand, {
+        let response = await axios.post("https://shopus-project.onrender.com/api/ecommerce/addBrands", brand, {
             headers: {
                 Authorization: `Bearer ${GetToken()}`
             }
