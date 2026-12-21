@@ -1,8 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import Header from '../comon/header'
 import Footer from '../comon/footer'
-
-import axios from 'axios'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import api from '../utils/axiosConfig'
 
@@ -22,7 +20,7 @@ function ProductDetail() {
 
     let FetchProductDetails = async () => {
         try {
-            let response = await axios.get(`/ecommerce/fetchSingleProducts/${_id}`)
+            let response = await api.get(`/ecommerce/fetchSingleProducts/${_id}`)
             console.log(response);
 
             if (response.data.success) {
@@ -85,10 +83,10 @@ function ProductDetail() {
 
         try {
 
-             let wishlistData = {
-            userId: profile.id,
-            productId: productdetail._id
-        }
+            let wishlistData = {
+                userId: profile.id,
+                productId: productdetail._id
+            }
 
             let response = await api.post(
                 "/user/wishlist/Addwishlist",
