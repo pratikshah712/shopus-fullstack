@@ -1,9 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import Header from '../comon/header'
-import Footer from '../comon/footer'
-import axios from 'axios'
-import { Link, useParams } from 'react-router-dom'
-import GetToken from '../utils/getToken'
+import Footer from '../comon/footer' 
+import { Link, useParams } from 'react-router-dom' 
 import api from '../utils/axiosConfig'
 
 function AllProducts() {

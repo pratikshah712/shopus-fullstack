@@ -31,7 +31,7 @@ function AddProduct() {
     const handleSubmit = async (e) => {
         try {
             e.preventDefault()
-            let response = await api.post("https://shopus-project.onrender.com/api/ecommerce/addProducts", product, {
+            let response = await api.post("/ecommerce/addProducts", product, {
                 headers: {
                     Authorization:
                         `Bearer ${GetToken()}`
