@@ -3,7 +3,7 @@ import GetToken from "./getToken";
 import Logout from "./Logout";
 
 let api = axios.create({
-    baseURL: "https://shopus-project.onrender.com"
+    baseURL: "https://shopus-project.onrender.com/api"
 })
 
 api.interceptors.request.use((config) => {
