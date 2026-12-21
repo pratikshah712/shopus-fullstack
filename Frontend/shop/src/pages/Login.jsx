@@ -2,8 +2,8 @@ import React, { useState } from 'react'
 import Header from '../comon/header'
 import Footer from '../comon/footer'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import axios from 'axios'
-import cookie from "js-cookie";
+ import cookie from "js-cookie";
+import api from '../utils/axiosConfig'
 
 function Login() {
   const navigate = useNavigate()
@@ -27,7 +27,7 @@ function Login() {
   let handleSubmit = async (e) => {
     e.preventDefault()
     try {
-      let response = await axios.post("https://shopus-project.onrender.com/api/auth/login", login)
+      let response = await api.post("https://shopus-project.onrender.com/api/auth/login", login)
       if (response.data.success) {
         cookie.set("token", response.data.token, { expires: 1 })
         cookie.set("role", response.data.role , {expires:1})

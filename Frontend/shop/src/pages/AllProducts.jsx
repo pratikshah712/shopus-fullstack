@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react'
 import Header from '../comon/header'
-import Footer from '../comon/footer'
-import axios from 'axios'
+import Footer from '../comon/footer' 
 import { Link, useParams } from 'react-router-dom'
 import GetToken from '../utils/getToken'
+import api from '../utils/axiosConfig'
 
 function AllProducts() {
     let [products, setProducts] = useState([])
@@ -14,7 +14,7 @@ function AllProducts() {
 
     let FetchProducts = async () => {
 
-        let response = await axios.get("https://shopus-project.onrender.com/api/ecommerce/fetchProducts", products)
+        let response = await api.get("https://shopus-project.onrender.com/api/ecommerce/fetchProducts", products)
 
         setProducts(response.data.Products)
 
@@ -23,7 +23,7 @@ function AllProducts() {
 
     let DeleteProducts = async () => {
 
-        let response = await axios.delete(`https://shopus-project.onrender.com/api/ecommerce/DeleteProducts/${_id}`, {
+        let response = await api.delete(`https://shopus-project.onrender.com/api/ecommerce/DeleteProducts/${_id}`, {
             headers: {
                 Authorization: `Bearer ${GetToken()}`
             }

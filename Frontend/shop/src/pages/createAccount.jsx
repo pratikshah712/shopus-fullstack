@@ -1,8 +1,8 @@
 import React, { useState } from 'react'
 import Header from '../comon/header'
 import Footer from '../comon/footer'
-import axios from "axios";
 import { Link } from 'react-router-dom';
+import api from '../utils/axiosConfig';
 
 function CreateAccount() {
     let [user, setUser] = useState({
@@ -20,7 +20,7 @@ function CreateAccount() {
     let handleSubmit = async (e) => {
         e.preventDefault()
         try {
-            let response = await axios.post("https://shopus-project.onrender.com/api/auth/signup", user)
+            let response = await api.post("https://shopus-project.onrender.com/api/auth/signup", user)
             if (response.data.success) {
                 alert("Account Created SuccesFully")
                 setUser({

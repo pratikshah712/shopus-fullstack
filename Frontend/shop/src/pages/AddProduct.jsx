@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Header from "../comon/header";
-import Footer from "../comon/footer";
-import axios from "axios";
+import Footer from "../comon/footer"; 
 import GetToken from "../utils/getToken";
 import api from "../utils/axiosConfig";
 
@@ -32,7 +31,7 @@ function AddProduct() {
     const handleSubmit = async (e) => {
         try {
             e.preventDefault()
-            let response = await axios.post("https://shopus-project.onrender.com/api/ecommerce/addProducts", product, {
+            let response = await api.post("https://shopus-project.onrender.com/api/ecommerce/addProducts", product, {
                 headers: {
                     Authorization:
                         `Bearer ${GetToken()}`

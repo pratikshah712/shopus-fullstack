@@ -1,8 +1,8 @@
 import React, { useState } from 'react'
 import Header from '../comon/header'
-import Footer from '../comon/footer'
-import axios from 'axios'
+import Footer from '../comon/footer' 
 import GetToken from '../utils/getToken'
+import api from '../utils/axiosConfig'
 
 function AddBrand() {
     let [brand, setBrand] = useState({
@@ -21,7 +21,7 @@ function AddBrand() {
     let handleSubmit = async (e) => {
         e.preventDefault()
         try {
-        let response = await axios.post("https://shopus-project.onrender.com/api/ecommerce/addBrands", brand, {
+        let response = await api.post("https://shopus-project.onrender.com/api/ecommerce/addBrands", brand, {
             headers: {
                 Authorization: `Bearer ${GetToken()}`
             }

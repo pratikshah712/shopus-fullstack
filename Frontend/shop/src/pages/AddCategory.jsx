@@ -1,8 +1,8 @@
 import React, { useState } from 'react'
 import Header from '../comon/header'
 import Footer from '../comon/footer'
-import axios from 'axios'
 import GetToken from '../utils/getToken'
+import api from '../utils/axiosConfig'
 
 function AddCategory() {
     let [category, setCategory] = useState({
@@ -21,7 +21,7 @@ function AddCategory() {
     let handleSubmit = async (e) => {
         e.preventDefault()
         try {
-            let response = await axios.post("https://shopus-project.onrender.com/api/ecommerce/addCategory", category, {
+            let response = await api.post("https://shopus-project.onrender.com/api/ecommerce/addCategory", category, {
                 headers: {
                     Authorization: `Bearer ${GetToken()}`
                 }
