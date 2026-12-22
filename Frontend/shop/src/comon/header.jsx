@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import GetToken from '../utils/getToken'
 import getRole from '../utils/getRole'
 import Logout from '../utils/Logout'
+import Breadcrumb from '../common/Breadcrumb'
 
 function Header() {
   let [token, setToken] = useState("")
@@ -847,6 +848,7 @@ function Header() {
       </header>
       {/*------------- header-section-end -------------*/}
 
+      <Breadcrumb />
     </>
   )
 }

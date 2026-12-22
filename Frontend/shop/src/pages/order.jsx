@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
 import Header from '../comon/header'
 import Footer from '../comon/footer'
 import api from '../utils/axiosConfig'
@@ -30,7 +29,6 @@ function Order() {
       <Header />
       <section className="blog about-blog">
         <div className="container">
-          <div className="blog-bradcrum"><Link to="/">Home</Link><span className="devider">/</span><span>Track order</span></div>
           <div className="blog-heading about-heading"><h1 className="heading">Track your order</h1></div>
         </div>
       </section>

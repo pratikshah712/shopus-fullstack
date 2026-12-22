@@ -299,11 +299,6 @@ function Checkout() {
       <div>
         <section className="blog about-blog">
           <div className="container">
-            <div className="blog-bradcrum">
-              <span><Link to="/">Home</Link></span>
-              <span className="devider">/</span>
-              <span><Link to="/checkout">Checkout</Link></span>
-            </div>
             <div className="blog-heading about-heading">
               <h1 className="heading">Checkout</h1>
             </div>

@@ -130,13 +130,6 @@ function ProductDetail() {
             {/*------------- products-info-section-------------*/}
             <section className="product product-info">
                 <div className="container">
-                    <div className="blog-bradcrum">
-                        <span><a href="index.html">Home</a></span>
-                        <span className="devider">/</span>
-                        <span><a href="product-sidebar.html">Shop</a></span>
-                        <span className="devider">/</span>
-                        <span><a href="#">Product Details</a></span>
-                    </div>
                     <div className="product-info-section">
                         <div className="row ">
                             <div className="col-md-6">

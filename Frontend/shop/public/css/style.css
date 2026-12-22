@@ -5425,6 +5425,30 @@ table .ticket-row:hover {
   font-size: 1.6rem;
   color: #232532;
   font-weight: 300;
+
+}
+
+.shopus-breadcrumb-container {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.shopus-breadcrumb-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.shopus-breadcrumb-item {
+  display: flex;
+  align-items: center;
+}
+
+.shopus-breadcrumb-separator {
+  margin: 0 0.8rem;
   font-family: "Inter", sans-serif;
 }
 

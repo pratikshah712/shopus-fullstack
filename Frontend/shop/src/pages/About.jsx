@@ -55,12 +55,6 @@ function About() {
       <main className="shopus-about">
         <section className="shopus-about-hero">
           <div className="container">
-            <nav className="shopus-about-breadcrumb" aria-label="Breadcrumb">
-              <Link to="/">Home</Link>
-              <span aria-hidden="true">/</span>
-              <span aria-current="page">About us</span>
-            </nav>
-
             <div className="shopus-about-hero-grid">
               <div className="shopus-about-hero-copy">
                 <p className="shopus-about-eyebrow">A marketplace for everyday discoveries</p>
